@@ -1,6 +1,5 @@
 ### architecture
 *    [node](./node)
 *    [cluster](./cluster)
-*    [transport](./architecture)
-*    [cluster](./cluster)
+*    [transport](./transport)
 *    [web_service](./web_service)
